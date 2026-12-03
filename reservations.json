@@ -1,0 +1,122 @@
+[
+    {
+        "rez_no": "REZ-751429",
+        "ad_soyad": "ze",
+        "telefon": "111",
+        "room_no": 103,
+        "giris_tarihi": "28.10.2026",
+        "cikis_tarihi": "03.11.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 6,
+        "toplam_ucret": 9000,
+        "status": "Aktif"
+    },
+    {
+        "rez_no": "REZ-AF9059",
+        "ad_soyad": "ka",
+        "telefon": "222",
+        "room_no": 101,
+        "giris_tarihi": "30.10.2026",
+        "cikis_tarihi": "05.11.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 6,
+        "toplam_ucret": 6000,
+        "status": "İptal Edildi"
+    },
+    {
+        "rez_no": "REZ-B34B3A",
+        "ad_soyad": "kü",
+        "telefon": "333",
+        "room_no": 102,
+        "giris_tarihi": "29.10.2026",
+        "cikis_tarihi": "30.10.2026",
+        "kisi_sayisi": 2,
+        "gece_sayisi": 1,
+        "toplam_ucret": 1500,
+        "status": "Aktif"
+    },
+    {
+        "rez_no": "REZ-94289B",
+        "ad_soyad": "de",
+        "telefon": "444",
+        "room_no": 101,
+        "giris_tarihi": "01.01.2026",
+        "cikis_tarihi": "10.02.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 40,
+        "toplam_ucret": 40000,
+        "status": "Aktif"
+    },
+    {
+        "rez_no": "REZ-9BC6F1",
+        "ad_soyad": "ce",
+        "telefon": "555",
+        "room_no": 102,
+        "giris_tarihi": "12.05.2026",
+        "cikis_tarihi": "20.05.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 8,
+        "toplam_ucret": 12000,
+        "status": "Aktif"
+    },
+    {
+        "rez_no": "REZ-137E2E",
+        "ad_soyad": "be",
+        "telefon": "666",
+        "room_no": 201,
+        "giris_tarihi": "21.07.2026",
+        "cikis_tarihi": "30.07.2026",
+        "kisi_sayisi": 4,
+        "gece_sayisi": 9,
+        "toplam_ucret": 22500,
+        "status": "Aktif"
+    },
+    {
+        "rez_no": "REZ-955836",
+        "ad_soyad": "fa",
+        "telefon": "777",
+        "room_no": 103,
+        "giris_tarihi": "07.12.2026",
+        "cikis_tarihi": "10.12.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 3,
+        "toplam_ucret": 4500,
+        "status": "Aktif"
+    },
+    {
+        "rez_no": "REZ-28BF5F",
+        "ad_soyad": "zeynep",
+        "telefon": "000",
+        "room_no": 101,
+        "giris_tarihi": "30.10.2026",
+        "cikis_tarihi": "07.11.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 8,
+        "toplam_ucret": 8000,
+        "status": "Aktif"
+    },
+    {
+        "rez_no": "REZ-8190F0",
+        "ad_soyad": "zeynep",
+        "telefon": "888",
+        "room_no": 101,
+        "giris_tarihi": "27.10.2026",
+        "cikis_tarihi": "30.10.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 3,
+        "toplam_ucret": 3000,
+        "status": "İptal Edildi"
+    },
+    {
+        "rez_no": "REZ-F39632",
+        "ad_soyad": "5",
+        "telefon": "5",
+        "room_no": 101,
+        "giris_tarihi": "9.12.2026",
+        "cikis_tarihi": "14.12.2026",
+        "kisi_sayisi": 1,
+        "gece_sayisi": 5,
+        "toplam_ucret": 5000,
+        "status": "Aktif"
+    }
+]
